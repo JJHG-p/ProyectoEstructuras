@@ -19,7 +19,9 @@ calculadoras y apuntes. Hecha con Angular 21 y Firebase.
 | Pila | `src/app/data-structures/pila.ts` | Historial de productos vistos |
 | Árbol | `src/app/data-structures/arbol.ts` | Categorías → materias → productos |
 | Heap | `src/app/data-structures/heap.ts` | Productos más solicitados |
-| Grafo (Dijkstra) | `src/app/data-structures/grafo.ts` | Ruta más corta entre puntos del campus |
+| Grafo (Dijkstra) | `src/app/models/grafo.ts` | Ruta más corta entre puntos del campus |
+
+Explicación completa del alcance, tecnologías y estructuras: [DOCUMENTO_FINAL.md](DOCUMENTO_FINAL.md)
 
 ## Cómo ejecutarlo
     git clone https://github.com/JJHG-p/ProyectoEstructuras.git
